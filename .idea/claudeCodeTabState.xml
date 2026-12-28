@@ -10,7 +10,7 @@
               <option name="provider" value="opencode" />
               <option name="sessionId" value="ses_d5411e835ffelZ1ucd71sdZbCS" />
               <option name="cwd" value="D:\Project\KeepThink" />
-              <option name="model" value="opencode-go/deepseek-v4.1-flash" />
+              <option name="model" value="opencode/deepseek-v4.1-flash-free" />
               <option name="permissionMode" value="default" />
               <option name="reasoningEffort" value="high" />
               <option name="claudeSupplierId" value="__session_supplier_unavailable__" />
