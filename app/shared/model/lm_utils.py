@@ -42,8 +42,12 @@ def get_llm_client(model: str | None = None, json_mode: bool = False) -> ChatOpe
     logger.info(f"[LLM客户端] 开始初始化新实例：模型={target_model}，JSON模式={json_mode}")
 
     # 4. 配置参数组装：区分「国产模型私有参数」和「OpenAI通用参数」
-    # extra_body：千问/即梦等国产模型专属私有参数（LangChain透传至API）
-    extra_body = {"enable_thinking": False}  # 千问专属：关闭思考链输出，减少冗余内容
+    # enable_thinking 仅 DashScope 上的 qwen3 系列支持；其他平台/模型透传该参数会报 400
+    extra_body = (
+        {"enable_thinking": False}
+        if "dashscope" in lm_config.base_url and "qwen3" in target_model.lower()
+        else None
+    )
     # model_kwargs：OpenAI通用参数，所有兼容API均支持
     model_kwargs = {}
     if json_mode:
