@@ -29,6 +29,7 @@ def resolve_input_file(state: ImportGraphState) -> ImportGraphState:
         state["is_pdf_read_enabled"] = False
         state["md_path"] = local_file_path
     else:
+        logger.warning("文件类型不符合要求，应为MD或PDF")
         return state
     # 3. 获取file_title
     state["file_title"] = Path(local_file_path).stem

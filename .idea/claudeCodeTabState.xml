@@ -8,15 +8,15 @@
             <TabSessionState>
               <option name="projectPath" value="D:\Project\KeepThink" />
               <option name="provider" value="opencode" />
-              <option name="sessionId" value="ses_d5411e835ffelZ1ucd71sdZbCS" />
+              <option name="sessionId" value="ses_d341e4f2cffezKZXnuXG7Ft0jV" />
               <option name="cwd" value="D:\Project\KeepThink" />
-              <option name="model" value="opencode/deepseek-v4.1-flash-free" />
+              <option name="model" value="opencode-go/deepseek-v4.1-flash" />
               <option name="permissionMode" value="default" />
               <option name="reasoningEffort" value="high" />
               <option name="claudeSupplierId" value="__session_supplier_unavailable__" />
               <option name="codexSupplierId" value="__session_supplier_unavailable__" />
               <option name="ompApprovalMode" value="" />
-              <option name="reviewTargetId" value="a877b227-2411-41e0-bf0e-fa7662172d4d" />
+              <option name="reviewTargetId" value="edf06be7-af74-4123-9fab-9f7ee0365e71" />
             </TabSessionState>
           </value>
         </entry>
